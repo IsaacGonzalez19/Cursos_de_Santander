@@ -1,0 +1,4 @@
+id,nombre,email,telefono,fecha_creacion,estatus
+1,Isaac Gonzalez,isaac@email.com,4420001111,2026-03-01,activo
+2,Laura Méndez,laura@email.com,4420002222,2026-03-05,inactivo
+3,Pedro Ramírez,pedro@email.com,4420003333,2026-03-10,activo
